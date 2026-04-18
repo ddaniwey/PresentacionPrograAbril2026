@@ -1,8 +1,11 @@
-//
-// Created by ddaniwey on 18/4/26.
-//
+#pragma once
+#include <iostream>
+#include "Hotel.h"
 
-#ifndef PRESENTACIONPROGRAABRIL_HABITACION_H
-#define PRESENTACIONPROGRAABRIL_HABITACION_H
-
-#endif //PRESENTACIONPROGRAABRIL_HABITACION_H
+class Habitacion : public Hotel
+{
+public:
+    Habitacion () { std::cout<<"Habitacion creada"<<std::endl; }
+    ~Habitacion (){ std::cout<<"Habitacion destruida"<<std::endl ;}
+    // NO es necesario ponerle override
+};

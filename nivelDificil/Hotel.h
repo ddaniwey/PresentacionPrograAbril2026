@@ -1,8 +1,12 @@
-//
-// Created by ddaniwey on 18/4/26.
-//
+#pragma once
+#include <iostream>
 
-#ifndef PRESENTACIONPROGRAABRIL_HOTEL_H
-#define PRESENTACIONPROGRAABRIL_HOTEL_H
+#pragma once
+#include <iostream>
 
-#endif //PRESENTACIONPROGRAABRIL_HOTEL_H
+class Hotel
+{
+public:
+    Hotel() { std::cout<<"Hotel creado"<<std::endl; }
+    virtual ~Hotel(){ std::cout<<"Hotel destruido"<<std::endl ;}
+};

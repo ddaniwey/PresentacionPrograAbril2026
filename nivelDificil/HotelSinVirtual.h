@@ -1,8 +1,9 @@
-//
-// Created by ddaniwey on 18/4/26.
-//
+#pragma once
+#include <iostream>
 
-#ifndef PRESENTACIONPROGRAABRIL_HOTELSINVIRTUAL_H
-#define PRESENTACIONPROGRAABRIL_HOTELSINVIRTUAL_H
-
-#endif //PRESENTACIONPROGRAABRIL_HOTELSINVIRTUAL_H
+class HotelSinVirtual
+{
+public:
+    HotelSinVirtual() { std::cout<<"Hotel sin virtual creado"<<std::endl; }
+    ~HotelSinVirtual(){ std::cout<<"Hotel sin virtual destruido"<<std::endl ;}
+};
